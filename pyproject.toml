@@ -1,0 +1,32 @@
+[project]
+name = "jarvis"
+version = "0.1.0"
+description = "JARVIS 4.0 — local-first, Obsidian-centered personal assistant (M1 slice)"
+requires-python = ">=3.12"
+dependencies = ["PyYAML>=6.0", "cryptography>=43"]
+
+[project.optional-dependencies]
+# Approved by owner 2026-11-13; installed in .venv.
+dev = ["pytest>=8", "mypy>=1.10", "ruff>=0.5", "types-PyYAML"]
+# Optional local embeddings (ADR-0003 option B). Approved by owner 2026-11-17 ("Approve step 2");
+# install only from config/embed-requirements.lock with --no-index --require-hashes.
+embed = ["torch==2.15.0", "transformers==5.22.1"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.mypy]
+strict = true
+mypy_path = "src"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"

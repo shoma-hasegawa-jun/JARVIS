@@ -1,0 +1,20 @@
+# Mirrors jarvis.policy.broker.DEFAULT_RULES (code is the source of truth at M1).
+owner_id: local-owner
+default: deny
+actions:
+  memory.capture:  {tier: R1, approval: false}
+  memory.stage:    {tier: R1, approval: false}
+  memory.search:   {tier: R0, approval: false}
+  memory.export:   {tier: R0, approval: false}
+  memory.promote:  {tier: R1, approval: true}
+  memory.forget:   {tier: R3, approval: true}
+  handoff.decide:  {tier: R1, approval: true}   # bound to handoff + decision + report digest
+  external.publish:      {tier: R2, enabled: false}
+  external.send_message: {tier: R2, enabled: false}
+  payment.charge:        {tier: R3, enabled: false}
+  device.actuate:        {tier: R3, enabled: false}
+  network.expose_port:   {tier: R3, enabled: false}
+approval:
+  binds: [action, target, params, tier]
+  single_use: true
+  default_ttl_minutes: 10

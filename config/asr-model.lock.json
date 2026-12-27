@@ -1,0 +1,34 @@
+{
+  "files": {
+    "var/models/kotoba-whisper-v2.0-ggml/ggml-kotoba-whisper-v2.0-q5_0.bin": {
+      "repo": "kotoba-tech/kotoba-whisper-v2.0-ggml",
+      "revision": "e3a0cf6a62b95911703cfb97d819292e058f12c3",
+      "size": 537819875,
+      "sha256": "4a3b92192b5d3578ff854a5876213e2e27af0c2d357492c2d14271e82c303658",
+      "license": "Apache-2.0"
+    },
+    "var/voice/samples/sample_ja_speech.wav": {
+      "repo": "kotoba-tech/kotoba-whisper-v1.0-ggml",
+      "revision": "bc0fb8704ab1108e06e3eaedeca1bf458ddbcd11",
+      "size": 6639070,
+      "sha256": "34ccae7ca0105bf69fc1cd8bf61574cb8691d6ceed5034e180791d3692334da9",
+      "license": "Apache-2.0"
+    },
+    "var/models/whisper.cpp-ggml/ggml-small-q5_1.bin": {
+      "repo": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "size": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+      "license": "MIT"
+    },
+    "var/models/whisper.cpp-ggml/ggml-medium-q5_0.bin": {
+      "repo": "ggerganov/whisper.cpp",
+      "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
+      "size": 539212467,
+      "sha256": "19fea4b380c3a618ec4723c3eef2eb785ffba0d0538cf43f8f235e7b3b34220f",
+      "license": "MIT"
+    }
+  },
+  "model": "var/models/whisper.cpp-ggml/ggml-small-q5_1.bin",
+  "accurate_model": "var/models/kotoba-whisper-v2.0-ggml/ggml-kotoba-whisper-v2.0-q5_0.bin"
+}

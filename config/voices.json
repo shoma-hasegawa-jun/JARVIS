@@ -1,0 +1,24 @@
+{
+  "note": "Voices JARVIS may speak with (owner decision 2026-11-18: 猫使ビィ and Voidoll, switchable). Each entry was checked against the voice library's terms; the credit must be shown wherever JARVIS speaks.",
+  "default": "nekotsuka_bi",
+  "voices": {
+    "nekotsuka_bi": {
+      "character": "猫使ビィ",
+      "style": "ノーマル",
+      "speaker_uuid": "c20a2254-0349-4470-9fc8-e5c0f8cf3404",
+      "style_id": 58,
+      "credit": "VOICEVOX:猫使ビィ",
+      "terms": "https://nekotukarb.wixsite.com/nekonohako/利用規約",
+      "conditions": "Credit required. No machine learning on the output. JARVIS must not present itself as 猫使ビィ. Company commercial use needs prior contact (personal and internal use do not)."
+    },
+    "voidoll": {
+      "character": "Voidoll",
+      "style": "ノーマル",
+      "speaker_uuid": "0ebe2c7d-96f3-4f0e-a2e3-ae13fe27c403",
+      "style_id": 89,
+      "credit": "VOICEVOX:Voidoll(CV:丹下桜)",
+      "terms": "https://blog.nicovideo.jp/niconews/224589.html",
+      "conditions": "Individuals only (companies are not licensed in principle). Credit required. No reverse engineering, analysis or machine learning. Must not be mistaken for official #コンパス content or harm the character's image."
+    }
+  }
+}

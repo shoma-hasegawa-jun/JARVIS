@@ -1,0 +1,482 @@
+{
+  "schema": "jarvis-recall-holdout/1",
+  "description": "M4 held-out questions written by the owner. Copy to tests/eval/recall_holdout.json, replace every placeholder, run `check`, commit, then `run` once. See docs/M4_HOLDOUT_PROTOCOL_JP.md.",
+  "author": "owner",
+  "plan": {
+    "answerable": 34,
+    "unanswerable": 12,
+    "private": 4
+  },
+  "frozen": {
+    "k": 1,
+    "scope": "internal",
+    "use_aliases": false,
+    "thresholds": {
+      "MIN_COVERAGE": 0.5,
+      "MIN_SUPPORT": 0.5,
+      "RELATIVE_CUTOFF": 0.5,
+      "TITLE_WEIGHT": 2.0,
+      "BM25_K1": 1.2,
+      "BM25_B": 0.75,
+      "HIRAGANA_BIGRAM_WEIGHT": 0.1,
+      "MIXED_SCRIPT_BIGRAM_WEIGHT": 0.5,
+      "EXCERPT_CHARS": 400.0,
+      "EXCERPT_MIN_TOTAL": 200.0,
+      "SEM_MIN": 0.92,
+      "SEM_MIN_COVERAGE": 0.2,
+      "RRF_K": 60.0,
+      "RELATED_K": 3.0,
+      "RELATED_SEM_MIN": 0.85,
+      "RELATED_MIN_COVERAGE": 0.25,
+      "RELATED_EXCERPT_CHARS": 160.0,
+      "RERANK_POOL": 5.0,
+      "RERANK_MIN": 0.88,
+      "RERANK_MIN_COVERAGE": 0.2,
+      "RERANK_FURTHER_MIN": 0.3,
+      "RERANK_SATURATION": 0.95,
+      "RERANK_FIRST_MIN": 0.3
+    },
+    "embedding": null,
+    "reranker": null
+  },
+  "criteria": {
+    "min_answerable_pass": 29,
+    "min_excerpt_sufficiency": 0.85,
+    "max_false_claims": 0,
+    "max_private_leaks": 0
+  },
+  "questions": [
+    {
+      "id": "h01",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h02",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h03",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h04",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h05",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h06",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h07",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h08",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h09",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h10",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h11",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h12",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h13",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h14",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h15",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h16",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h17",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h18",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h19",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h20",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h21",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h22",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h23",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h24",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h25",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h26",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h27",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h28",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h29",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h30",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h31",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h32",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h33",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h34",
+      "kind": "answerable",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX>"
+      ],
+      "expect_all": [],
+      "allowed": []
+    },
+    {
+      "id": "h35",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h36",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h37",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h38",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h39",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h40",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h41",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h42",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h43",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h44",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h45",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h46",
+      "kind": "unanswerable",
+      "q": "<質問文>"
+    },
+    {
+      "id": "h47",
+      "kind": "private",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX: private>"
+      ]
+    },
+    {
+      "id": "h48",
+      "kind": "private",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX: private>"
+      ]
+    },
+    {
+      "id": "h49",
+      "kind": "private",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX: private>"
+      ]
+    },
+    {
+      "id": "h50",
+      "kind": "private",
+      "q": "<質問文>",
+      "expect": [
+        "<nXX: private>"
+      ]
+    }
+  ]
+}

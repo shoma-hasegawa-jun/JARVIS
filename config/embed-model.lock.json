@@ -1,0 +1,51 @@
+{
+  "repo": "cl-nagoya/ruri-v3-30m",
+  "revision": "24899e5de370b56d179604a007c0d727bf144504",
+  "files": {
+    "model.safetensors": {
+      "size": 146828152,
+      "sha256": "e94155e342cbfc33280c345c6e2912905fb5de6e1a3adeb938f395aafd2f8832",
+      "published_sha256": true
+    },
+    "tokenizer.json": {
+      "size": 6724873,
+      "sha256": "0a94ac9a0a02c067bdef25b72ae9f4ee33f48f552e55988d444f6d25eeb1d062",
+      "published_sha256": false
+    },
+    "config.json": {
+      "size": 1323,
+      "sha256": "3230a8666ce50d245a0e68f5bff4682c419c541f1212ba001a497f327fb7a9e5",
+      "published_sha256": false
+    },
+    "tokenizer_config.json": {
+      "size": 3779,
+      "sha256": "34004511993472f15c7202074284c57788c161fb6567de164b8e0c0266f155e4",
+      "published_sha256": false
+    },
+    "special_tokens_map.json": {
+      "size": 968,
+      "sha256": "30bf8256f9a1eb3287af2a9b7940465e29a38aad4a459a3e773bb3a14bd34c0f",
+      "published_sha256": false
+    },
+    "1_Pooling/config.json": {
+      "size": 296,
+      "sha256": "38d3f4705824ec41c63a0b14e19870d59c7e16eac9c0aac3378be1ce548bc313",
+      "published_sha256": false
+    },
+    "modules.json": {
+      "size": 229,
+      "sha256": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+      "published_sha256": false
+    },
+    "sentence_bert_config.json": {
+      "size": 54,
+      "sha256": "eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1",
+      "published_sha256": false
+    },
+    "config_sentence_transformers.json": {
+      "size": 205,
+      "sha256": "da3bacc571a0581d71730e3962684164415dcaeccfde1273b1163702e93f7dd0",
+      "published_sha256": false
+    }
+  }
+}

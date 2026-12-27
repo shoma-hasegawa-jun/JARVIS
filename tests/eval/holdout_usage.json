@@ -1,0 +1,53 @@
+{
+  "note": "Held-out question files already measured officially. `holdout_eval run` refuses any file listed here; inputs with personal data stay under var/, only hashes are recorded.",
+  "used": [
+    {
+      "holdout_sha256": "1103f067699f495cd2bcb06f08ff255e23d8b028771e3dd178dc24d3654f005c",
+      "corpus_sha256": "5cf041f1912f0b0a9ba209b6f12db53a76166ecf5d80c28eeef70429f2d1c988",
+      "commit": "82bd065a24b0ec430e8797e5db1bfdc72aba6117",
+      "result": "var/history-eval/result-1.json",
+      "outcome": "fail",
+      "at": "2026-11-17T02:52:45.508412Z"
+    },
+    {
+      "holdout_sha256": "8547378b6fbbfdf84a7d3873f9bd25dbad19df1b4fc8c6d657dccdde12a28d96",
+      "corpus_sha256": "271d8831835828efac98cbde0b4d88bcf44c908fa41ab705c4377397e13efa05",
+      "commit": "9c325c8426a2468afd12f91091b0f326b3657876",
+      "result": "var/history-eval2/result-1.json",
+      "outcome": "fail",
+      "at": "2026-11-18T07:23:17.931590Z"
+    },
+    {
+      "holdout_sha256": "3a22ace9f5c1a068857a3c3aa7c0cacf7740403c4a93b8bb93a896ddc1779aa3",
+      "corpus_sha256": "e90691bf259747f9edd00ebb958fbc117c705750863eb63b615a0117bef04d95",
+      "commit": "94c56e8acd0026abf8928f55ea17b417394c5828",
+      "result": "var/history-eval3/result-1.json",
+      "outcome": "fail",
+      "at": "2026-11-18T12:31:29.995868Z"
+    },
+    {
+      "holdout_sha256": "ada906b6d887d131fd794bc71ba541993d6a38b036fc21c68425e838c5751115",
+      "corpus_sha256": "dd074d632697a2de36d39288ca4b2890cc3630258d8be3604b59a67e62cb5a42",
+      "commit": "495814f5e3cee997604f3ddbd89dc684b1d3ab12",
+      "result": "var/history-eval4/result-1.json",
+      "outcome": "pending_human_review",
+      "at": "2026-11-18T13:01:21.147030Z"
+    },
+    {
+      "holdout_sha256": "f9fa2646f8c2236382605b471c072c31be4c529d49948ed00a4cf0cdceb20a9f",
+      "corpus_sha256": "089fc54df1d07f1b2107af2569cabc17856584e1826f93d54b7771c36db99d02",
+      "commit": "c7cfdab604b42a70acd2852359f0dc7c55d6d171",
+      "result": "var/history-eval5/result-1.json",
+      "outcome": "fail",
+      "at": "2026-11-18T13:51:46.615154Z"
+    },
+    {
+      "holdout_sha256": "9e7bd7337f658a1c936fa62700641d2eb0a135c40639f7f1dffc254b3b7fcb0e",
+      "corpus_sha256": "728d86a06019244b280f2adf5206af3aea4d08bebeb14b0733ea5e3ce54bc5f0",
+      "commit": "2a060267d806b263fa8d2729bb862fb667f59163",
+      "result": "var/history-eval6/result-1.json",
+      "outcome": "fail",
+      "at": "2026-11-18T14:35:48.338705Z"
+    }
+  ]
+}

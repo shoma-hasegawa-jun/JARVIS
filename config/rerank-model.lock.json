@@ -1,0 +1,32 @@
+{
+  "repo": "hotchpotch/japanese-reranker-xsmall-v2",
+  "revision": "de99fd2f16c7b5df1df1bcc1d9ad2c16d88ce93a",
+  "license": "MIT",
+  "files": {
+    "config.json": {
+      "size": 1349,
+      "sha256": "000e467d32955bfda4b55b5b7a48f46eb4d650cb8b3b8d872b13480ed0d7222f",
+      "published": "blob:01bbaf2d9b2f000ff34e25d7a4cbc4d0d6612e98"
+    },
+    "model.safetensors": {
+      "size": 147093036,
+      "sha256": "93a48c41e3deeb772a024057ed163f803dfe550052b9e2155cbe2b9631602961",
+      "published": "sha256:93a48c41e3deeb772a024057ed163f803dfe550052b9e2155cbe2b9631602961"
+    },
+    "tokenizer.json": {
+      "size": 6724873,
+      "sha256": "0a94ac9a0a02c067bdef25b72ae9f4ee33f48f552e55988d444f6d25eeb1d062",
+      "published": "blob:8289cb63738c88756e373156923ca5c6de4518d0"
+    },
+    "tokenizer_config.json": {
+      "size": 3779,
+      "sha256": "34004511993472f15c7202074284c57788c161fb6567de164b8e0c0266f155e4",
+      "published": "blob:c3048587f403be5134d92a477ba807cd5d763a72"
+    },
+    "special_tokens_map.json": {
+      "size": 968,
+      "sha256": "30bf8256f9a1eb3287af2a9b7940465e29a38aad4a459a3e773bb3a14bd34c0f",
+      "published": "blob:5b2990c23a7b26649482db1fdd447b0aee8b14d3"
+    }
+  }
+}

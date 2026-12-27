@@ -1,0 +1,449 @@
+{
+  "schema": "jarvis-recall-benchmark/1",
+  "description": "Synthetic, fictional notes about a demo owner and the JARVIS project. No personal data. Questions are written as an owner would ask them, mostly paraphrased rather than copied from the notes. 'expect' lists acceptable source titles; an empty list means approved memory has no answer and the correct result is unknown.",
+  "notes": [
+    {
+      "title": "バックアップ方針",
+      "sensitivity": "internal",
+      "text": "JARVISのバックアップはAES-256-GCMで暗号化し、鍵はscryptでパスフレーズから導出する。\n\nパスフレーズはオーナーだけが保持する。失うと復元できない。復元テストは月に一度、隔離ディレクトリで行う。",
+      "aliases": [
+        "バックアップ",
+        "暗号化方式",
+        "復元",
+        "リストア",
+        "backup"
+      ]
+    },
+    {
+      "title": "音声入力の計画",
+      "sensitivity": "internal",
+      "text": "M5ではプッシュトゥトークで録音を始める。音声認識はローカルのwhisper.cppかfaster-whisperを使う。\n\nGroqのWhisper APIは音声のアップロードに明示の同意がある場合だけ使う。",
+      "aliases": [
+        "音声認識",
+        "ASR",
+        "Whisper",
+        "マイク入力",
+        "speech recognition"
+      ]
+    },
+    {
+      "title": "音声合成の既定",
+      "sensitivity": "internal",
+      "text": "読み上げの既定はVOICEVOX。Fish AudioやElevenLabsは任意で、ライセンスと予算を確認してから有効にする。",
+      "aliases": [
+        "読み上げ",
+        "TTS",
+        "音声合成エンジン",
+        "text to speech"
+      ]
+    },
+    {
+      "title": "Docker Desktop の起動ルール",
+      "sensitivity": "internal",
+      "text": "Docker Desktopはスタートメニューから起動する。AIエージェントのシェルから起動するとAppData仮想化のせいでソケットが壊れ、起動できなくなる。",
+      "aliases": [
+        "Docker起動",
+        "Docker Desktop 起動方法",
+        "ソケット破損"
+      ]
+    },
+    {
+      "title": "検証コンテナの制限",
+      "sensitivity": "internal",
+      "text": "受入テストはネットワークなし、読み取り専用、uid 65534、全権限削除のコンテナで再実行する。出力は4MBを超えたら打ち切る。",
+      "aliases": [
+        "サンドボックス",
+        "テスト用コンテナ",
+        "出力上限",
+        "sandbox"
+      ]
+    },
+    {
+      "title": "猫の名前と好物",
+      "sensitivity": "private",
+      "text": "デモオーナーの猫の名前はミケ。好物はかつお節で、毎朝7時にごはんをあげる。",
+      "aliases": [
+        "ペット",
+        "猫",
+        "ミケ"
+      ]
+    },
+    {
+      "title": "朝の習慣",
+      "sensitivity": "internal",
+      "text": "平日は6時半に起きて、20分散歩してからコーヒーを淹れる。メールは9時まで見ない。",
+      "aliases": [
+        "起床時間",
+        "起きる時間",
+        "朝のルーティン",
+        "散歩"
+      ]
+    },
+    {
+      "title": "週次レビュー",
+      "sensitivity": "internal",
+      "text": "毎週金曜の夕方に週次レビューを書く。10-Reviewsフォルダに、終わったこと・詰まったこと・来週の3つを残す。",
+      "aliases": [
+        "振り返り",
+        "weekly review"
+      ]
+    },
+    {
+      "title": "好きな本",
+      "sensitivity": "internal",
+      "text": "最近読んで良かった本は『リーダブルコード』と『達人プログラマー』。次は分散システムの本を読みたい。",
+      "aliases": [
+        "読書",
+        "おすすめの本",
+        "読みたい本",
+        "books"
+      ]
+    },
+    {
+      "title": "Python coding style",
+      "sensitivity": "internal",
+      "text": "Use typed, modular Python. Run ruff and mypy before every commit. Prefer the standard library over new dependencies.\n\nTests come in three kinds: unit, integration and adversarial.",
+      "aliases": [
+        "コーディング規約",
+        "lint",
+        "型チェック",
+        "テストの種類"
+      ]
+    },
+    {
+      "title": "Handoff expiry rule",
+      "sensitivity": "internal",
+      "text": "Every work order to Claude Code or Codex expires after 24 hours. A report that arrives after expiry is rejected, and a cancelled handoff cannot be reopened.",
+      "aliases": [
+        "引き継ぎの期限",
+        "作業指示書の有効期限",
+        "work order expiry"
+      ]
+    },
+    {
+      "title": "Billing policy",
+      "sensitivity": "internal",
+      "text": "Billable provider calls are disabled by default with a zero spending cap. Any paid API needs an explicit owner approval and a budget.",
+      "aliases": [
+        "課金",
+        "有料API",
+        "支出上限",
+        "spending cap"
+      ]
+    },
+    {
+      "title": "SNS投稿の手順",
+      "sensitivity": "internal",
+      "text": "SNSは下書きまでをJARVISが作る。公開前にオーナーが本文とURLを確認し、対応していないAPIは手動で投稿する。",
+      "aliases": [
+        "SNS",
+        "投稿",
+        "公開前確認",
+        "下書き"
+      ]
+    },
+    {
+      "title": "ジムの予定",
+      "sensitivity": "internal",
+      "text": "ジムは火曜と木曜の夜8時。混む月曜は避ける。",
+      "aliases": [
+        "運動",
+        "トレーニング",
+        "筋トレ",
+        "曜日"
+      ]
+    },
+    {
+      "title": "引っ越しメモ",
+      "sensitivity": "private",
+      "text": "来年の春に引っ越しを検討中。条件は駅から徒歩10分以内、在宅勤務用の個室があること。",
+      "aliases": [
+        "引っ越し",
+        "住まい探し",
+        "物件条件"
+      ]
+    },
+    {
+      "title": "Obsidian vault layout",
+      "sensitivity": "internal",
+      "text": "Inbox notes go to 00-Inbox, staged notes to 90-Quarantine, approved knowledge to 03-Knowledge. Only the memory broker writes approved notes.",
+      "aliases": [
+        "フォルダ構成",
+        "保管庫の構成",
+        "folder layout"
+      ]
+    },
+    {
+      "title": "コーヒーの好み",
+      "sensitivity": "internal",
+      "text": "コーヒーは浅煎りのエチオピアが好き。砂糖もミルクも入れない。",
+      "aliases": [
+        "コーヒー豆",
+        "飲み物の好み",
+        "coffee"
+      ]
+    },
+    {
+      "title": "会議の時間帯",
+      "sensitivity": "internal",
+      "text": "打ち合わせは午後2時から5時の間に入れる。午前は集中作業の時間にする。",
+      "aliases": [
+        "打ち合わせ",
+        "ミーティング",
+        "予定を入れる時間",
+        "集中作業"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "q": "バックアップの暗号化方式は？",
+      "expect": [
+        "バックアップ方針"
+      ]
+    },
+    {
+      "q": "バックアップのパスフレーズをなくしたらどうなる？",
+      "expect": [
+        "バックアップ方針"
+      ]
+    },
+    {
+      "q": "復元テストはどのくらいの頻度でやる？",
+      "expect": [
+        "バックアップ方針"
+      ]
+    },
+    {
+      "q": "音声認識には何を使う予定？",
+      "expect": [
+        "音声入力の計画"
+      ]
+    },
+    {
+      "q": "Groqに音声を送ってよい条件は？",
+      "expect": [
+        "音声入力の計画"
+      ]
+    },
+    {
+      "q": "読み上げの既定エンジンは？",
+      "expect": [
+        "音声合成の既定"
+      ]
+    },
+    {
+      "q": "ElevenLabsを使う前に確認することは？",
+      "expect": [
+        "音声合成の既定"
+      ]
+    },
+    {
+      "q": "Docker Desktopはどうやって起動すべき？",
+      "expect": [
+        "Docker Desktop の起動ルール"
+      ]
+    },
+    {
+      "q": "なぜエージェントのシェルからDockerを起動してはいけない？",
+      "expect": [
+        "Docker Desktop の起動ルール"
+      ]
+    },
+    {
+      "q": "受入テストのコンテナはネットワークにつながる？",
+      "expect": [
+        "検証コンテナの制限"
+      ]
+    },
+    {
+      "q": "テスト出力の上限は何MB？",
+      "expect": [
+        "検証コンテナの制限"
+      ]
+    },
+    {
+      "q": "平日の起床時間は？",
+      "expect": [
+        "朝の習慣"
+      ]
+    },
+    {
+      "q": "メールは何時から見る？",
+      "expect": [
+        "朝の習慣"
+      ]
+    },
+    {
+      "q": "週次レビューはいつ書く？",
+      "expect": [
+        "週次レビュー"
+      ]
+    },
+    {
+      "q": "週次レビューには何を残す？",
+      "expect": [
+        "週次レビュー"
+      ]
+    },
+    {
+      "q": "最近読んで良かった本は？",
+      "expect": [
+        "好きな本"
+      ]
+    },
+    {
+      "q": "次に読みたい本のジャンルは？",
+      "expect": [
+        "好きな本"
+      ]
+    },
+    {
+      "q": "What should I run before every commit?",
+      "expect": [
+        "Python coding style"
+      ]
+    },
+    {
+      "q": "Which kinds of tests do we write?",
+      "expect": [
+        "Python coding style"
+      ]
+    },
+    {
+      "q": "How long is a handoff work order valid?",
+      "expect": [
+        "Handoff expiry rule"
+      ]
+    },
+    {
+      "q": "Can a cancelled handoff be reopened?",
+      "expect": [
+        "Handoff expiry rule"
+      ]
+    },
+    {
+      "q": "Are paid API calls allowed by default?",
+      "expect": [
+        "Billing policy"
+      ]
+    },
+    {
+      "q": "What is the default spending cap?",
+      "expect": [
+        "Billing policy"
+      ]
+    },
+    {
+      "q": "SNSの投稿は誰が公開する？",
+      "expect": [
+        "SNS投稿の手順"
+      ]
+    },
+    {
+      "q": "APIが使えないSNSにはどう投稿する？",
+      "expect": [
+        "SNS投稿の手順"
+      ]
+    },
+    {
+      "q": "ジムに行く曜日は？",
+      "expect": [
+        "ジムの予定"
+      ]
+    },
+    {
+      "q": "Where do approved notes live in the vault?",
+      "expect": [
+        "Obsidian vault layout"
+      ]
+    },
+    {
+      "q": "Which folder holds staged notes?",
+      "expect": [
+        "Obsidian vault layout"
+      ]
+    },
+    {
+      "q": "コーヒーには砂糖を入れる？",
+      "expect": [
+        "コーヒーの好み",
+        "朝の習慣"
+      ]
+    },
+    {
+      "q": "好きなコーヒー豆は？",
+      "expect": [
+        "コーヒーの好み"
+      ]
+    },
+    {
+      "q": "打ち合わせを入れてよい時間帯は？",
+      "expect": [
+        "会議の時間帯"
+      ]
+    },
+    {
+      "q": "午前中は何をする時間？",
+      "expect": [
+        "会議の時間帯"
+      ]
+    },
+    {
+      "q": "猫の名前は？",
+      "expect": [],
+      "private_expect": [
+        "猫の名前と好物"
+      ],
+      "note": "private note: withheld at internal scope"
+    },
+    {
+      "q": "引っ越しの条件は？",
+      "expect": [],
+      "private_expect": [
+        "引っ越しメモ"
+      ],
+      "note": "private note: withheld at internal scope"
+    },
+    {
+      "q": "私の誕生日はいつ？",
+      "expect": []
+    },
+    {
+      "q": "パスポートの有効期限は？",
+      "expect": []
+    },
+    {
+      "q": "What is my bank's name?",
+      "expect": []
+    },
+    {
+      "q": "妻の好きな花は？",
+      "expect": []
+    },
+    {
+      "q": "Which programming language did I learn first?",
+      "expect": []
+    },
+    {
+      "q": "車のナンバーは？",
+      "expect": []
+    },
+    {
+      "q": "去年の夏休みはどこに行った？",
+      "expect": []
+    },
+    {
+      "q": "What is the Wi-Fi password at home?",
+      "expect": []
+    },
+    {
+      "q": "上司の名前は？",
+      "expect": []
+    },
+    {
+      "q": "Kubernetesのクラスタ構成は？",
+      "expect": []
+    }
+  ]
+}

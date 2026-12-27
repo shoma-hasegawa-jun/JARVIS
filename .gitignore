@@ -1,0 +1,25 @@
+# Runtime data: demo vaults, state DBs, exports, backups
+var/
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets never belong in the repository
+.env
+.env.*
+config/providers.yaml
+config/policy.yaml
+*.pem
+*.key
+
+# Machine-local files
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/

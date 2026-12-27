@@ -1,0 +1,23 @@
+# Example only. Copy to providers.yaml (gitignored) after owner review.
+# No secrets here: store credentials in the OS keychain and reference them by ID.
+budget:
+  billable_enabled: false
+  daily_usd_cap: 0
+  monthly_usd_cap: 0
+  auto_top_up: false
+
+providers:
+  no_model:      {enabled: true,  billable: false}
+  mock_llm:      {enabled: true,  billable: false}
+  claude_code:   {enabled: false, billable: false, note: "supervised CLI, not a runtime API"}
+  codex:         {enabled: false, billable: false, note: "supervised CLI, not a runtime API"}
+  gemini_cli:    {enabled: false, billable: false, note: "verify Google AI Pro quota first"}
+  hermes_agent:  {enabled: false, billable: true,  note: "choose and verify backing provider"}
+  muse_code:     {enabled: false, billable: false, note: "verify availability"}
+  meta_model_api: {enabled: false, billable: true}
+
+voice:
+  microphone_enabled: false
+  asr: mock            # later: local faster-whisper / whisper.cpp
+  tts: mock            # later: voicevox (local)
+  cloud_audio_upload_consent: false   # Groq-hosted Whisper requires explicit consent
