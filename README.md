@@ -76,7 +76,7 @@ $env:PYTHONPATH = "src"
 
 ## 担当とAIの利用
 
-個人開発です。先に作った音声アシスタント METATORON が前身で、設計の土台は MERCEDES です（どちらも非公開）。目的、開発の順番、導入するもの、各段階の承認は本人が判断しました。実装には Claude Code、レビューには Codex を使っています。
+個人開発です。開発の途中で分岐し、声で使う形に一から作り直したものが [METATORON](https://github.com/shoma-hasegawa-jun/METATORON) です。設計の土台は MERCEDES です（非公開）。目的、開発の順番、導入するもの、各段階の承認は本人が判断しました。実装には Claude Code、レビューには Codex を使っています。
 
 ## 詳しい資料
 
